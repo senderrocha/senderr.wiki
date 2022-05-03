@@ -36,7 +36,7 @@ Vent Screw
 ![Vent Screw](https://github.com/senderrocha/senderr/blob/master/file/vent%20screw.jpeg)
 
 Fibra de vidro
-https://github.com/senderrocha/senderr/blob/master/file/5C644AFE-E273-4EF5-9A27-67C8FBB402FC.jpeg
+![Fibra de vidro](https://github.com/senderrocha/senderr/blob/master/file/5C644AFE-E273-4EF5-9A27-67C8FBB402FC.jpeg)
 
 Barra de metal no meio do material
 
@@ -44,7 +44,7 @@ Barra de metal no meio do material
 ## Partes importantes do material
 
 Balanca:
-https://github.com/senderrocha/senderr/blob/master/file/147A2E91-A048-46A8-A7CD-3EBD4F6244C0.jpeg
+![Balanca](https://github.com/senderrocha/senderr/blob/master/file/147A2E91-A048-46A8-A7CD-3EBD4F6244C0.jpeg)
 
 
 
